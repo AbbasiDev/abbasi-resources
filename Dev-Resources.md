@@ -4,6 +4,33 @@
 
 ---
 
+# 📑 Table of Contents
+
+- [🌐 General Development Resources](#-general-development-resources)
+- [🏗️ HTML Resources & Tools](#️-html-resources--tools)
+- [🎨 CSS Resources & Tools](#-css-resources--tools)
+- [🧵 Sass Resources & Tools](#-sass-resources--tools)
+- [⚡ JavaScript Resources & Tools](#-javascript-resources--tools)
+- [🔷 TypeScript Resources & Tools](#-typescript-resources--tools)
+- [⚛️ React Resources & Tools](#️-react-resources--tools)
+- [🟢 Node.js Resources & Tools](#-nodejs-resources--tools)
+- [🔌 API Resources & Tools](#-api-resources--tools)
+- [🗄️ Database Resources & Tools](#️-database-resources--tools)
+- [📁 Git & Version Control Resources](#-git--version-control-resources)
+- [📝 Markdown & Documentation Resources](#-markdown--documentation-resources)
+- [🖥️ PowerShell Resources & Tools](#️-powershell-resources--tools)
+- [🔍 Regular Expressions (Regex) Resources & Tools](#-regular-expressions-regex-resources--tools)
+- [💻 Code Editors & IDEs](#-code-editors--ides)
+- [🧪 Testing & Debugging Resources](#-testing--debugging-resources)
+- [🌍 Browser Development Tools](#-browser-development-tools)
+- [🚀 Hosting & Deployment Resources](#-hosting--deployment-resources)
+- [🗂️ Content Management Systems (CMS)](#️-content-management-systems-cms)
+- [🖼️ Website Templates & UI Resources](#️-website-templates--ui-resources)
+- [🛠️ Development Tools](#️-development-tools)
+- [🔄 File Conversion](#-file-conversion)
+
+---
+
 ## 🌐 General Development Resources
 
 ### 🗺️ Developer Roadmaps & Surveys
