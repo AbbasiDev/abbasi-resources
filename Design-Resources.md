@@ -6,7 +6,7 @@
 
 # 📑 Table of Contents
 
-- [🖼️ Media & Stock Assets](#-media--stock-assets)
+- [🖼️ Media & Stock Assets](#️-media--stock-assets)
   - [📸 Stock Photos](#-stock-photos)
   - [🎬 Stock Videos](#-stock-videos)
   - [🗂️ Stock & Asset Libraries](#️-stock--asset-libraries)
@@ -20,7 +20,7 @@
   - [🆓 Free Design Assets](#-free-design-assets)
   - [📚 Design Resource Collections](#-design-resource-collections)
 
-- [❤️ Icons](#-icons)
+- [❤️ Icons](#️-icons)
   - [⚡️ Open Source Icon Libraries](#️-open-source-icon-libraries)
   - [🔣 Icon Collections](#-icon-collections)
 
@@ -52,7 +52,7 @@
 
 - [🅿️ Photoshop Resources](#️-photoshop-resources)
   - [🅿️ Photoshop Assets](#️-photoshop-assets)
-  - [🖌️ Brush Libraries](#-brush-libraries)
+  - [🖌️ Brush Libraries](#️-brush-libraries)
 
 - [🧭 Design Resource Directories](#-design-resource-directories)
 
