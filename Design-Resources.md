@@ -14,7 +14,6 @@
 - [🏛️ Design Systems & UX](#️-design-systems--ux)
 - [💡 Design Inspiration](#-design-inspiration)
 - [📦 Mockups & Presentation](#-mockups--presentation)
-- [🅿️ Photoshop Resources](#-photoshop-resources)
 - [🧭 Design Resource Directories](#-design-resource-directories)
 
 ---
@@ -267,21 +266,6 @@
 
 - [Mockey](https://mockey.ai)
 - [Device Shots](https://deviceshots.com)
-
----
-
-## 🅿️ Photoshop Resources
-
-### 🅿️ Photoshop Assets
-
-- [PSFiles](https://psfiles.com)
-- [PSD Freebies](https://psdfreebies.com)
-
-### 🖌️ Brush Libraries
-
-- [MyPhotoshopBrushes](https://myphotoshopbrushes.com)
-- [Brusheezy](https://brusheezy.com)
-- [BrushLovers](https://brushlovers.com)
 
 ---
 
