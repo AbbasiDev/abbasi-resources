@@ -14,7 +14,7 @@
 - [🏛️ Design Systems & UX](#️-design-systems--ux)
 - [💡 Design Inspiration](#-design-inspiration)
 - [📦 Mockups & Presentation](#-mockups--presentation)
-- [🅿️ Photoshop Resources](#️-photoshop-resources)
+- [🅿️ Photoshop Resources](#-photoshop-resources)
 - [🧭 Design Resource Directories](#-design-resource-directories)
 
 ---
