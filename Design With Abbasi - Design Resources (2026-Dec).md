@@ -80,12 +80,6 @@
 - [Hero Patterns](https://heropatterns.com)
 - [Pattern Monster](https://pattern.monster)
 
-### 🧊 3D Assets
-
-- [Sketchfab](https://sketchfab.com)
-- [Poly Pizza](https://poly.pizza)
-- [Icons8 3D Illustrations](https://icons8.com/illustrations)
-
 ---
 
 ## ❤️ Icons & Symbols
@@ -349,13 +343,10 @@
 
 - [Responsively App](https://responsively.app)
 - [BrowserStack](https://www.browserstack.com)
-- [Page Ruler](https://chromewebstore.google.com/detail/page-ruler/jcbmcnpepaddoablkmgchdkbklobjkcl)
 
 ### 🧰 General Design Tools
 
 - [Figma Community](https://www.figma.com/community)
-- [Coolors](https://coolors.co)
-- [Haikei](https://haikei.app)
 - [Shots](https://shots.so)
 
 ---
@@ -368,7 +359,6 @@
 - [Design Sweets](https://designsweets.co)
 - [DesignTrash](https://designtrash.com)
 - [Stacks](https://www.stacksoftools.com/design)
-- [Awesome Design](https://github.com/awesome-design/awesome-design)
 
 ---
 
