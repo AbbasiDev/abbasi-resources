@@ -70,7 +70,6 @@
 ### 📐 Vector & SVG Resources
 
 - [Vecteezy](https://www.vecteezy.com)
-- [SVG Repo](https://www.svgrepo.com)
 - [FreeSVG](https://freesvg.org)
 
 ### 🌈 Patterns & Backgrounds
@@ -165,7 +164,6 @@
 ### 🔠 Typography Tools
 
 - [Type Scale](https://typescale.com)
-- [Typescale](https://typescale.com)
 - [Modular Scale](https://www.modularscale.com)
 
 ### 🔍 Font Identification
@@ -272,9 +270,6 @@
 
 - [Dribbble](https://dribbble.com)
 - [Behance](https://www.behance.net)
-- [Mobbin](https://mobbin.com)
-- [Page Flows](https://pageflows.com)
-- [Refero](https://refero.design)
 - [Screenlane](https://screenlane.com)
 
 ### 🏷️ Branding & Graphic Design Inspiration
@@ -318,7 +313,6 @@
 - [Jitter](https://jitter.video)
 - [Rive](https://rive.app)
 - [LottieFiles](https://lottiefiles.com)
-- [Spline](https://spline.design)
 
 ### ✨ Motion Design Resources
 
@@ -347,7 +341,6 @@
 ### 🧰 General Design Tools
 
 - [Figma Community](https://www.figma.com/community)
-- [Shots](https://shots.so)
 
 ---
 
